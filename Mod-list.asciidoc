@@ -11,7 +11,7 @@ These are the mods used in the creation of this guide.
 |_Adjustable HUD_
 |http://www.nexusmods.com/fallout3/mods/15886/
 
-|_Advanced Recon Range Finder_
+|_Advanced Recon Range Finder FO3_
 |http://www.nexusmods.com/fallout3/mods/15744/
 
 |_Advanced Recon Stealth Armor_
@@ -26,7 +26,7 @@ These are the mods used in the creation of this guide.
 |_Advanced Recon Trap Detection_
 |http://www.nexusmods.com/fallout3/mods/15641/
 
-|_Alton IL_
+|_Alton IL - Huge World and Quest Mod_
 |http://www.nexusmods.com/fallout3/mods/16949/
 
 |_Alton Revoiced lip files_
@@ -41,7 +41,7 @@ These are the mods used in the creation of this guide.
 |_An Evening With Mister Manchester_
 |http://www.nexusmods.com/fallout3/mods/5630/
 
-|_Arefu Expanded_
+|_Arefu Expanded v1_7d by Azar_
 |http://www.nexusmods.com/fallout3/mods/8976/
 
 |_Beards of Fallout_
@@ -65,34 +65,34 @@ These are the mods used in the creation of this guide.
 |_Chems and Meds Re-Texture Pack_
 |http://www.nexusmods.com/fallout3/mods/15960/
 
-|_CINEMATECH_
+|_CINEMATECH - Film Grains and Styles_
 |http://www.nexusmods.com/fallout3/mods/15745/
 
 |_Clean-Deluxe_
 |http://www.nexusmods.com/fallout3/mods/17115/
 
-|_Community Ammunition Library_
+|_Community Ammunition Library - CALIBR_
 |http://www.nexusmods.com/fallout3/mods/3447/
 
 |_Darkened Interiors_
 |http://www.nexusmods.com/fallout3/mods/16935/
 
-|_Darnified UI_
+|_DarNified UI F3_
 |http://forums.bethsoft.com/topic/1085562-wipzbeta-darnified-ui-f3/
 
 |_DCInteriors Project_
 |http://www.nexusmods.com/fallout3/mods/5573/
 
-|_Director’s Chair_
+|_Directors Chair - Total Visual Control_
 |http://www.nexusmods.com/fallout3/mods/17899/
 
-|_Dynavision_
+|_DYNAVISION - Dynamic Depth of Field_
 |http://www.nexusmods.com/fallout3/mods/17876/
 
 |_Earth from Space texture for Mothership Zeta_
 |http://www.nexusmods.com/fallout3/mods/19294/
 
-|_Energy Visuals Enhanced_
+|_EVE - Energy Visuals Enhanced_
 |http://www.nexusmods.com/fallout3/mods/8340/
 
 |_Enhanced Blood Textures v2_22b_
@@ -125,10 +125,10 @@ These are the mods used in the creation of this guide.
 |_Fallout 3 re-animated_
 |http://www.nexusmods.com/fallout3/mods/7670/
 
-|_Fallout 3 redesigned_
+|_Fallout 3 Redesigned - Formerly Project Beauty HD_
 |http://www.nexusmods.com/fallout3/mods/6341/
 
-|_Fallout 3 Wanderers Edition_
+|_FWE - FO3 Wanderers Edition_
 |http://www.nexusmods.com/fallout3/mods/2761/
 
 |_Fallout Street Lights_
@@ -140,7 +140,7 @@ These are the mods used in the creation of this guide.
 |_Faster Pipboy Faster_
 |http://www.nexusmods.com/newvegas/mods/35225/
 
-|_Flora Overhaul_
+|_FO3 Flora Overhaul_
 |http://www.nexusmods.com/fallout3/mods/19864/
 
 |_FO3-WRP - Weapon Retexture Project_
@@ -158,10 +158,10 @@ These are the mods used in the creation of this guide.
 |_Hi-Res Weapons v3_
 |http://www.nexusmods.com/fallout3/mods/481/
 
-|_Immersive HUD_
+|_Immersive HUD - iHUD_
 |http://www.nexusmods.com/fallout3/mods/15790/
 
-|_Impervious Power Armor_
+|_Impervious Power Armour_
 |http://www.nexusmods.com/fallout3/mods/13325/
 
 |_Improved Glass Bullet Impact_
@@ -170,19 +170,19 @@ These are the mods used in the creation of this guide.
 |_Improved LOD Noise Texture_
 |http://www.nexusmods.com/fallout3/mods/17743/
 
-|_Improved Sound FX v1.3_
+|_Improved Sound FX v1_3_
 |http://www.nexusmods.com/fallout3/mods/627/
 
 |_krzymar HI-RES Moon_
 |http://www.nexusmods.com/fallout3/mods/538/
 
-|_Large Address Aware Enabler for Fallout 3_
+|_Large Address Aware Enabler for FO3_
 |http://www.nexusmods.com/fallout3/mods/6510/
 
-|_Lost in Light_
+|_LiL - An Eye Improvement Mod_
 |http://www.nexusmods.com/fallout3/mods/19163/
 
-|_Marts Mutant Mod_
+|_Marts Mutant Mod - RC 62_
 |http://www.nexusmods.com/fallout3/mods/3211/
 
 |_Megaton Lighting Overhaul_
@@ -203,7 +203,7 @@ These are the mods used in the creation of this guide.
 |_Mr Smiths Scrapyard_
 |http://www.nexusmods.com/fallout3/mods/14075/
 
-|_NMCS Texture Pack_
+|_NMCs_Texture_Pack_for_FO3_
 |http://www.nexusmods.com/fallout3/mods/12056/
 
 |_Personal Achievements Log_
@@ -212,16 +212,16 @@ These are the mods used in the creation of this guide.
 |_PipBoy 3000 HD Retexture_
 |http://www.nexusmods.com/fallout3/mods/20373/
 
-|_Project Reality_
+|_F3ProjectRealityMkI_
 |http://www.nexusmods.com/fallout3/mods/17418/
 
-|_Pure Water_
+|_PureWater_
 |http://www.nexusmods.com/fallout3/mods/2599/
 
 |_Retextured Clutter Collection_
 |http://www.nexusmods.com/fallout3/mods/6894/
 
-|_RH Ironsights_
+|_RH_IronSights - FOSE_
 |http://www.nexusmods.com/fallout3/mods/6938/
 
 |_Rivet City Texture Pack_
@@ -248,7 +248,7 @@ These are the mods used in the creation of this guide.
 |_Terrain_Pack_ROCKS_ADD_ON_PACK_
 |http://www.nexusmods.com/fallout3/mods/866/
 
-|_The IMAGINATOR_
+|_The IMAGINATOR for FO3 - Visual Control Device_
 |http://www.nexusmods.com/fallout3/mods/16875/
 
 |_The Institute - a fully voiced quest mod_
@@ -257,10 +257,10 @@ These are the mods used in the creation of this guide.
 |_To sleep - perchance to dream_
 |http://www.nexusmods.com/fallout3/mods/6921/
 
-|_Unofficial Fallout 3 Patch_
+|_UPDATED Unofficial Fallout 3 Patch_
 |http://www.nexusmods.com/fallout3/mods/19122/
 
-|_User Interface Organizer_
+|_UIO - User Interface Organizer_
 |http://www.nexusmods.com/fallout3/mods/20867/
 
 |_UWWUT - Unique Weapons With Unique Textures_
@@ -274,6 +274,5 @@ These are the mods used in the creation of this guide.
 
 |_Whats Your Brand - cigarette texture megapack_
 |http://www.nexusmods.com/fallout3/mods/591/
-
 
 |===
