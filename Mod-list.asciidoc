@@ -1,1 +1,279 @@
-**TODO**: fill in the blanks.
+These are the mods used in the creation of this guide.
+
+[cols="40%, 60%", options="header"]
+|===
+|Name
+|URL
+
+|_A Note Easily Missed_
+|http://www.nexusmods.com/fallout3/mods/4730/
+
+|_Adjustable HUD_
+|http://www.nexusmods.com/fallout3/mods/15886/
+
+|_Advanced Recon Range Finder_
+|http://www.nexusmods.com/fallout3/mods/15744/
+
+|_Advanced Recon Stealth Armor_
+|http://www.nexusmods.com/fallout3/mods/2654/
+
+|_Advanced Recon Thermal Nightvision Patcher_
+|http://www.nexusmods.com/fallout3/mods/20806/
+
+|_Advanced Recon Thermal Nightvision_
+|http://www.nexusmods.com/fallout3/mods/15653/
+
+|_Advanced Recon Trap Detection_
+|http://www.nexusmods.com/fallout3/mods/15641/
+
+|_Alton IL_
+|http://www.nexusmods.com/fallout3/mods/16949/
+
+|_Alton Revoiced lip files_
+|http://www.nexusmods.com/fallout3/mods/22041/
+
+|_Alton Revoicing Project_
+|http://www.nexusmods.com/fallout3/mods/20859/
+
+|_Ambient Wasteland 2_
+|http://www.nexusmods.com/fallout3/mods/12602/
+
+|_An Evening With Mister Manchester_
+|http://www.nexusmods.com/fallout3/mods/5630/
+
+|_Arefu Expanded_
+|http://www.nexusmods.com/fallout3/mods/8976/
+
+|_Beards of Fallout_
+|http://www.nexusmods.com/fallout3/mods/18622/
+
+|_Better Booze_
+|http://www.nexusmods.com/fallout3/mods/626/
+
+|_Better Game Performance_
+|http://www.nexusmods.com/fallout3/mods/13520/
+
+|_Better High Detail Map and Icons_
+|http://www.nexusmods.com/fallout3/mods/16898/
+
+|_Better HiRes Skill Books_
+|http://www.nexusmods.com/fallout3/mods/3876/
+
+|_Better PreWar and Burned Books_
+|http://www.nexusmods.com/fallout3/mods/3679/
+
+|_Chems and Meds Re-Texture Pack_
+|http://www.nexusmods.com/fallout3/mods/15960/
+
+|_CINEMATECH_
+|http://www.nexusmods.com/fallout3/mods/15745/
+
+|_Clean-Deluxe_
+|http://www.nexusmods.com/fallout3/mods/17115/
+
+|_Community Ammunition Library_
+|http://www.nexusmods.com/fallout3/mods/3447/
+
+|_Darkened Interiors_
+|http://www.nexusmods.com/fallout3/mods/16935/
+
+|_Darnified UI_
+|http://forums.bethsoft.com/topic/1085562-wipzbeta-darnified-ui-f3/
+
+|_DCInteriors Project_
+|http://www.nexusmods.com/fallout3/mods/5573/
+
+|_Director’s Chair_
+|http://www.nexusmods.com/fallout3/mods/17899/
+
+|_Dynavision_
+|http://www.nexusmods.com/fallout3/mods/17876/
+
+|_Earth from Space texture for Mothership Zeta_
+|http://www.nexusmods.com/fallout3/mods/19294/
+
+|_Energy Visuals Enhanced_
+|http://www.nexusmods.com/fallout3/mods/8340/
+
+|_Enhanced Blood Textures v2_22b_
+|http://www.nexusmods.com/fallout3/mods/101/
+
+|_Enhanced Night Sky_
+|http://www.nexusmods.com/fallout3/mods/442/
+
+|_eXcalibr - ammo eXpansion pack_
+|http://www.nexusmods.com/fallout3/mods/11684/
+
+|_Existence 2_0 - Robot Radio_
+|http://www.nexusmods.com/fallout3/mods/5612/
+
+|_Expanded Megaton House V3_
+|http://www.nexusmods.com/fallout3/mods/2136/
+
+|_Fake Fullscreen Mode Windowed - Alt Tab Fix_
+|http://www.nexusmods.com/fallout3/mods/16001/
+
+|_Fallout 3 - Enhanced Camera_
+|http://www.nexusmods.com/fallout3/mods/20183/
+
+|_Fallout 3 - HD Audio Overhaul – v1.21_
+|http://www.nexusmods.com/fallout3/mods/13055/
+
+|_Fallout 3 Hirezd_
+|http://www.nexusmods.com/fallout3/mods/19931/
+
+|_Fallout 3 re-animated_
+|http://www.nexusmods.com/fallout3/mods/7670/
+
+|_Fallout 3 redesigned_
+|http://www.nexusmods.com/fallout3/mods/6341/
+
+|_Fallout 3 Wanderers Edition_
+|http://www.nexusmods.com/fallout3/mods/2761/
+
+|_Fallout Street Lights_
+|http://www.nexusmods.com/fallout3/mods/8069/
+
+|_Fallout Stutter Remover_
+|http://www.nexusmods.com/fallout3/mods/8886/
+
+|_Faster Pipboy Faster_
+|http://www.nexusmods.com/newvegas/mods/35225/
+
+|_Flora Overhaul_
+|http://www.nexusmods.com/fallout3/mods/19864/
+
+|_FO3-WRP - Weapon Retexture Project_
+|http://www.nexusmods.com/fallout3/mods/18133/
+
+|_GNR Enhanced_
+|http://www.nexusmods.com/fallout3/mods/14946/
+
+|_Hall Of Equipment_
+|http://www.nexusmods.com/fallout3/mods/17145/
+
+|_HD Smoky Fire and Explosions for FO3_
+|http://www.nexusmods.com/fallout3/mods/20053/
+
+|_Hi-Res Weapons v3_
+|http://www.nexusmods.com/fallout3/mods/481/
+
+|_Immersive HUD_
+|http://www.nexusmods.com/fallout3/mods/15790/
+
+|_Impervious Power Armor_
+|http://www.nexusmods.com/fallout3/mods/13325/
+
+|_Improved Glass Bullet Impact_
+|http://www.nexusmods.com/fallout3/mods/13120/
+
+|_Improved LOD Noise Texture_
+|http://www.nexusmods.com/fallout3/mods/17743/
+
+|_Improved Sound FX v1.3_
+|http://www.nexusmods.com/fallout3/mods/627/
+
+|_krzymar HI-RES Moon_
+|http://www.nexusmods.com/fallout3/mods/538/
+
+|_Large Address Aware Enabler for Fallout 3_
+|http://www.nexusmods.com/fallout3/mods/6510/
+
+|_Lost in Light_
+|http://www.nexusmods.com/fallout3/mods/19163/
+
+|_Marts Mutant Mod_
+|http://www.nexusmods.com/fallout3/mods/3211/
+
+|_Megaton Lighting Overhaul_
+|http://www.nexusmods.com/fallout3/mods/7875/
+
+|_Megaton Walkway_
+|http://www.nexusmods.com/fallout3/mods/8247/
+
+|_Megaton_Texture_Pack_
+|http://www.nexusmods.com/fallout3/mods/1662/
+
+|_Mothership Zeta Crew_
+|http://www.nexusmods.com/fallout3/mods/8747/
+
+|_Mothership Zeta DLC Retextured_
+|http://www.nexusmods.com/fallout3/mods/8260/
+
+|_Mr Smiths Scrapyard_
+|http://www.nexusmods.com/fallout3/mods/14075/
+
+|_NMCS Texture Pack_
+|http://www.nexusmods.com/fallout3/mods/12056/
+
+|_Personal Achievements Log_
+|http://www.nexusmods.com/fallout3/mods/11326/
+
+|_PipBoy 3000 HD Retexture_
+|http://www.nexusmods.com/fallout3/mods/20373/
+
+|_Project Reality_
+|http://www.nexusmods.com/fallout3/mods/17418/
+
+|_Pure Water_
+|http://www.nexusmods.com/fallout3/mods/2599/
+
+|_Retextured Clutter Collection_
+|http://www.nexusmods.com/fallout3/mods/6894/
+
+|_RH Ironsights_
+|http://www.nexusmods.com/fallout3/mods/6938/
+
+|_Rivet City Texture Pack_
+|http://www.nexusmods.com/fallout3/mods/3612/
+
+|_RobCo Certified Textures_
+|http://www.nexusmods.com/fallout3/mods/13428/
+
+|_RobCo Certified_
+|http://www.nexusmods.com/fallout3/mods/712/
+
+|_SeraphTCs Personal Achievements Log FIX_
+|http://www.nexusmods.com/fallout3/mods/18678/
+
+|_Shiloh DS - Clean Pipboy Screen_
+|http://www.nexusmods.com/newvegas/mods/36255/
+
+|_SmoothLight - Pip-Boy Light Enhancer_
+|http://www.nexusmods.com/fallout3/mods/18389/
+
+|_Terrain Pack_
+|http://www.nexusmods.com/fallout3/mods/774/
+
+|_Terrain_Pack_ROCKS_ADD_ON_PACK_
+|http://www.nexusmods.com/fallout3/mods/866/
+
+|_The IMAGINATOR_
+|http://www.nexusmods.com/fallout3/mods/16875/
+
+|_The Institute - a fully voiced quest mod_
+|http://www.nexusmods.com/fallout3/mods/14449/
+
+|_To sleep - perchance to dream_
+|http://www.nexusmods.com/fallout3/mods/6921/
+
+|_Unofficial Fallout 3 Patch_
+|http://www.nexusmods.com/fallout3/mods/19122/
+
+|_User Interface Organizer_
+|http://www.nexusmods.com/fallout3/mods/20867/
+
+|_UWWUT - Unique Weapons With Unique Textures_
+|http://www.nexusmods.com/fallout3/mods/6309/
+
+|_Vault 101 Revisited_
+|http://www.nexusmods.com/fallout3/mods/13308/
+
+|_Weapon Mod Kits_
+|http://www.nexusmods.com/fallout3/mods/3388/
+
+|_Whats Your Brand - cigarette texture megapack_
+|http://www.nexusmods.com/fallout3/mods/591/
+
+
+|===
