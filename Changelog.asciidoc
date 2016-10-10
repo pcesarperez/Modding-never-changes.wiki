@@ -24,10 +24,10 @@ I decided to repack all the broken texture mods in each chapter, creating three 
 
 The mods I have merged in this chapter are:
 
-* http://www.nexusmods.com/fallout3/mods/1662/[_Megaton\_Texture\_Pack_]
+* http://www.nexusmods.com/fallout3/mods/1662/[_Megaton_Texture_Pack_]
 * http://www.nexusmods.com/fallout3/mods/3612/[_Rivet City Texture Pack_]
 * http://www.nexusmods.com/fallout3/mods/774/[_Terrain Pack_]
-* http://www.nexusmods.com/fallout3/mods/866/[_Terrain\_Pack\_ROCKS\_ADD\_ON\_PACK_]
+* http://www.nexusmods.com/fallout3/mods/866/[_Terrain_Pack_ROCKS_ADD_ON_PACK_]
 
 == (v0.41) [02/10/2016] Rewrite complete up to chapter 7.
 
@@ -115,7 +115,7 @@ I have not tested the mods, so I hope the game won't crash when going on any of 
 
 == (v0.27) [11/09/2016] Rewrite complete up to 4.4.4.
 
-The chapter about weapons (http://www.nexusmods.com/fallout3/mods/8340/[_EVE_], http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_]) has changed dramatically. Using https://www.youtube.com/watch?v=TOSIL9k9dKk[Xuul's video] as a source of enlightenment, I have a less cluttered procedure, although a bit more complex. http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_] install procedures have been completely rewritten, and I have installed several bridges I left out the previous iteration.
+The chapter about weapons (http://www.nexusmods.com/fallout3/mods/8340/[_EVE_], http://www.nexusmods.com/fallout3/mods/6938/[_RH_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_]) has changed dramatically. Using https://www.youtube.com/watch?v=TOSIL9k9dKk[Xuul's video] as a source of enlightenment, I have a less cluttered procedure, although a bit more complex. http://www.nexusmods.com/fallout3/mods/6938/[_RH_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_] install procedures have been completely rewritten, and I have installed several bridges I left out the previous iteration.
 
 I also included the http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] patch between _FWE_, _MMM_ and _EVE_ permanently. I think it's safer to do so. I will include instructions for the http://www.nexusmods.com/fallout3/mods/6341/[_Project Beauty_] patch later.
 
@@ -132,14 +132,14 @@ Well, this has been a hell of a task.
 After finishing chapter 4.2, I started with 4.3.1, about http://www.nexusmods.com/fallout3/mods/2761/[_FWE_]. But I made _three_ mistakes.
 
 . I didn't read BenWah's advice about creating a single file with the three available files for http://www.nexusmods.com/fallout3/mods/2761/[_FWE_] in Nexus, provided you where using NMM instead of FOMOD (as I am doing). NMM doesn't install http://www.nexusmods.com/fallout3/mods/2761/[_FWE_] the right way unless you merge the files first and foremost. As a collateral result, I discovered Xuul's videos, which have been *VERY* helpful.
-. I installed http://www.nexusmods.com/fallout3/mods/627/[_Improved Sound FX v1\_3_] before _FWE_, and I didn't know, at the time, that these two mods collide. And, maybe due to NMM corruption (that's the third point), this simple fact fucked up the installation of http://www.nexusmods.com/fallout3/mods/2761/[_FWE_].
+. I installed http://www.nexusmods.com/fallout3/mods/627/[_Improved Sound FX v1_3_] before _FWE_, and I didn't know, at the time, that these two mods collide. And, maybe due to NMM corruption (that's the third point), this simple fact fucked up the installation of http://www.nexusmods.com/fallout3/mods/2761/[_FWE_].
 . My copy of NMM was corrupted. I don't know why, but the file which keeps track of the installed files per mod (thus, using them to detect overlaps), located in `%NMM_HOME%\Fallout3\Mods\VirtualInstall\VirtualModConfig.xml`, contained information about _deleted_ mods I was no longer using (or I hadn't installed yet). You can imagine the plethora of WTFs I expelled when my installed mods count didn't match with my active mods count.
 
 In short, I had to start over again! However, several bonuses have been gained:
 
 * I found a new mod to speed up the Pip-Boy animation (http://www.nexusmods.com/newvegas/mods/35225/[_Faster Pipboy Faster_]), so pulling it up is not excruciatingly slow.
 * I fixed the green tint problem with high resolution maps using http://www.nexusmods.com/newvegas/mods/36255/[_Shiloh DS - Clean Pipboy Screen_] mod. The "Clean Pipboy Screen" feature in http://www.nexusmods.com/fallout3/mods/16898/[_Better High Detail Map and Icons_] only removes "old electronics" artifacts from the Pip-Boy screen, but it doesn't remove the green tint. Besides, with this mod the map fits perfectly within the bounds of the usable area, without need to tinker with configuration files.
-* I relocated http://www.nexusmods.com/fallout3/mods/627/[_Improved Sound FX v1\_3_] after http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], screwing up my functional approach to mod setup, but hey, you have to make sacrifices now and then.
+* I relocated http://www.nexusmods.com/fallout3/mods/627/[_Improved Sound FX v1_3_] after http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], screwing up my functional approach to mod setup, but hey, you have to make sacrifices now and then.
 
 Next stop: http://www.nexusmods.com/fallout3/mods/3211/[_Mart Mutants Mod_]!
 
@@ -235,13 +235,13 @@ On a side note, it's a bit difficult to write a guide like this with a cat cravi
 
 At last!
 
-I have finished the section about weapons system revamp (http://www.nexusmods.com/fallout3/mods/3388/[_WMK_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_]). The game runs without crashes (apparently), but I have no installed the compatibility patch among http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/3211/[_MMM_], because we are going to install http://www.nexusmods.com/fallout3/mods/6341/[_Project Beauty_], and there is a combo patch for all of them.
+I have finished the section about weapons system revamp (http://www.nexusmods.com/fallout3/mods/3388/[_WMK_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/6938/[_RH_IronSights_]). The game runs without crashes (apparently), but I have no installed the compatibility patch among http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/3211/[_MMM_], because we are going to install http://www.nexusmods.com/fallout3/mods/6341/[_Project Beauty_], and there is a combo patch for all of them.
 
 The end is nigh!
 
 == (v0.9) [24/07/2016] Section about _MMM_ reworked.
 
-I have rewritten the section about http://www.nexusmods.com/fallout3/mods/3211/[_Martigen's Mutant Mod_], using one of the merged patches from http://www.nexusmods.com/fallout3/mods/16787/[Paradox Ignition]. I am going to use these patches for http://www.nexusmods.com/fallout3/mods/3388/[_WMK_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_] also, applying a http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] compatibility patch when finished.
+I have rewritten the section about http://www.nexusmods.com/fallout3/mods/3211/[_Martigen's Mutant Mod_], using one of the merged patches from http://www.nexusmods.com/fallout3/mods/16787/[Paradox Ignition]. I am going to use these patches for http://www.nexusmods.com/fallout3/mods/3388/[_WMK_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/6938/[_RH_IronSights_] also, applying a http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] compatibility patch when finished.
 
 == (v0.8) [24/07/2016] Section about audio overhaul finished.
 
