@@ -1,6 +1,6 @@
 These are the mods used in the creation of this guide.
 
-[cols="40%, 60%", options="header"]
+[cols="1,2", options="header"]
 |===
 |Name
 |URL
