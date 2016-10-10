@@ -14,7 +14,7 @@ I have corrected the inner structure of some of the texture mods in this chapter
 
 Taking a look at the data folder of _Fallout 3_, I can see several folders and files that hardly fit in there. I will have to scan through all the installed mods, looking for strange structures to fix them, if necessary.
 
-For now, I am going to fix chapter 6.9, because the texture mod for _Mothership Zeta_ is neither suitable for automatic installation with NMM.
+For now, I am going to fix chapter 6.9, because the texture mod http://www.nexusmods.com/fallout3/mods/8260/[_Mothership Zeta DLC Retextured_] is neither suitable for automatic installation with NMM.
 
 == (v0.42) [02/10/2016] Correction of chapter 6.4.
 
@@ -24,16 +24,16 @@ I decided to repack all the broken texture mods in each chapter, creating three 
 
 The mods I have merged in this chapter are:
 
-* _Megaton\_Texture\_Pack_
-* _Rivet City Texture Pack_
-* _Terrain Pack_
-* _Terrain\_Pack\_ROCKS\_ADD\_ON\_PACK_
+* http://www.nexusmods.com/fallout3/mods/1662/[_Megaton\_Texture\_Pack_]
+* http://www.nexusmods.com/fallout3/mods/3612/[_Rivet City Texture Pack_]
+* http://www.nexusmods.com/fallout3/mods/774/[_Terrain Pack_]
+* http://www.nexusmods.com/fallout3/mods/866/[_Terrain\_Pack\_ROCKS\_ADD\_ON\_PACK_]
 
-== (v0.41) [02/10/2016] Rewrite complete up to 7.
+== (v0.41) [02/10/2016] Rewrite complete up to chapter 7.
 
 As I said, I have rewritten chapter 7, taking new screenshots. Nothing fancy.
 
-== (v0.40) [02/10/2016] Rewrite complete up to 6.9.
+== (v0.40) [02/10/2016] Rewrite complete up to chapter 6.9.
 
 FUCK YEAH!
 
@@ -45,7 +45,7 @@ I am going to rewrite chapter 7, about the creation of a merged mod, with update
 
 Sadly, I discovered that a lot of the texture mods I have installed are just not working, because the folder structure in these mods is not standard. I will have to rewrite these chapters, paying attention to each file and fixing the structure when necessary. That will be v0.42.
 
-== (v0.39) [02/10/2016] Rewrite complete up to 6.7.
+== (v0.39) [02/10/2016] Rewrite complete up to chapter 6.7.
 
 This is the last of the rewritten chapters of the first iteration, and it's about animations and faces.
 
@@ -53,13 +53,13 @@ I have two new chapters ahead, one about weapons retexturing and the other about
 
 We are almost there!
 
-== (v0.38) [02/10/2016] Rewrite complete up to 6.6.
+== (v0.38) [02/10/2016] Rewrite complete up to chapter 6.6.
 
 The chapter about lighting had gone through little modifications: just a bit of extra info about the mods and new downscaled and clean screenshots, that is all.
 
 == (v0.37) [02/10/2016] Rewrite complete up to 6.5.
 
-I have revamped the chapter 6.4 about new textures, focusing on giving the Wasteland a way better look. I had the chapter finished last night, but then I decided to replace _UHQ Terrain Overhaul_ for _Terrain Pack_ from NMC, to ensure maximum compatibility.
+I have revamped the chapter 6.4 about new textures, focusing on giving the Wasteland a way better look. I had the chapter finished last night, but then I decided to replace http://www.nexusmods.com/fallout3/mods/19799/[_UHQ Terrain Overhaul_] for http://www.nexusmods.com/fallout3/mods/774/[_Terrain Pack_] from NMC, to ensure maximum compatibility.
 
 The chapter 6.5 is brand new, focusing on small objects scattered throughout the Wasteland. There are a lot of textures here, and my rig is starting to scream in pain every time I run the game to take some screenshots.
 
@@ -87,7 +87,7 @@ The next chapter will be more or less equivalent, but from that point on, there'
 
 == (v0.33) [18/09/2016] New chapter about new explorable places in D.C.
 
-This is the final chapter before starting with textures, meshes and animations. It's a new chapter, and it covers _DCInteriors Project_, which add tons of explorable places in Downtown D.C. in particular and the Wasteland in general.
+This is the final chapter before starting with textures, meshes and animations. It's a new chapter, and it covers http://www.nexusmods.com/fallout3/mods/5573/[_DCInteriors Project_], which add tons of explorable places in Downtown D.C. in particular and the Wasteland in general.
 
 == (v0.32) [18/09/2016] New chapter about Megaton urban planning.
 
@@ -95,7 +95,7 @@ I have added a new chapter with two mods that change the urban landscape of Mega
 
 == (v0.31) [18/09/2016] New chapter about crafting robots.
 
-This is a brand new chapter about _RobCo Certified_, a mod which allows you to repair and create robots for a better nerdy experience.
+This is a brand new chapter about http://www.nexusmods.com/fallout3/mods/712/[_RobCo Certified_], a mod which allows you to repair and create robots for a better nerdy experience.
 
 == (v0.30) [16/09/2016] Rewrite complete up to 4.4.3.
 
@@ -115,13 +115,13 @@ I have not tested the mods, so I hope the game won't crash when going on any of 
 
 == (v0.27) [11/09/2016] Rewrite complete up to 4.4.4.
 
-The chapter about weapons (_EVE_, _RH\_IronSights_ and _WMK_) has changed dramatically. Using Xuul's video as a source of enlightenment, I have a less cluttered procedure, although a bit more complex. _RH\_IronSights_ and _WMK_ install procedures have been completely rewritten, and I have installed several bridges I left out the previous iteration.
+The chapter about weapons (http://www.nexusmods.com/fallout3/mods/8340/[_EVE_], http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_]) has changed dramatically. Using https://www.youtube.com/watch?v=TOSIL9k9dKk[Xuul's video] as a source of enlightenment, I have a less cluttered procedure, although a bit more complex. http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_] install procedures have been completely rewritten, and I have installed several bridges I left out the previous iteration.
 
-I also included the _Blackened_ patch between _FWE_, _MMM_ and _EVE_ permanently. I think it's safer to do so. I will include instructions for the _Project Beauty_ patch later.
+I also included the http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] patch between _FWE_, _MMM_ and _EVE_ permanently. I think it's safer to do so. I will include instructions for the http://www.nexusmods.com/fallout3/mods/6341/[_Project Beauty_] patch later.
 
 == (v0.26) [09/09/2016] Rewrite complete up to 4.3.3.
 
-The chapter about Mart's Mutant Mod is complete. I have only made a few minor corrections because the chapter was updated enough.
+The chapter about http://www.nexusmods.com/fallout3/mods/3211/[_Mart's Mutant Mod_] is complete. I have only made a few minor corrections because the chapter was updated enough.
 
 Let's go on.
 
@@ -129,19 +129,19 @@ Let's go on.
 
 Well, this has been a hell of a task.
 
-After finishing chapter 4.2, I started with 4.3.1, about FWE. But I made _three_ mistakes.
+After finishing chapter 4.2, I started with 4.3.1, about http://www.nexusmods.com/fallout3/mods/2761/[_FWE_]. But I made _three_ mistakes.
 
-. I didn't read BenWah's advice about creating a single file with the three available files for FWE in Nexus, provided you where using NMM instead of FOMOD (as I am doing). NMM doesn't install FWE the right way unless you merge the files first and foremost. As a collateral result, I discovered Xuul's videos, which have been **VERY** helpful.
-. I installed _Improved Sound FX v1\_3_ before FWE, and I didn't know, at the time, that these two mods collide. And, maybe due to NMM corruption (that's the third point), this simple fact fucked up the installation of FWE.
+. I didn't read BenWah's advice about creating a single file with the three available files for http://www.nexusmods.com/fallout3/mods/2761/[_FWE_] in Nexus, provided you where using NMM instead of FOMOD (as I am doing). NMM doesn't install http://www.nexusmods.com/fallout3/mods/2761/[_FWE_] the right way unless you merge the files first and foremost. As a collateral result, I discovered Xuul's videos, which have been *VERY* helpful.
+. I installed http://www.nexusmods.com/fallout3/mods/627/[_Improved Sound FX v1\_3_] before _FWE_, and I didn't know, at the time, that these two mods collide. And, maybe due to NMM corruption (that's the third point), this simple fact fucked up the installation of http://www.nexusmods.com/fallout3/mods/2761/[_FWE_].
 . My copy of NMM was corrupted. I don't know why, but the file which keeps track of the installed files per mod (thus, using them to detect overlaps), located in `%NMM_HOME%\Fallout3\Mods\VirtualInstall\VirtualModConfig.xml`, contained information about _deleted_ mods I was no longer using (or I hadn't installed yet). You can imagine the plethora of WTFs I expelled when my installed mods count didn't match with my active mods count.
 
 In short, I had to start over again! However, several bonuses have been gained:
 
-* I found a new mod to speed up the Pip-Boy animation ([_Faster Pipboy Faster_](http://www.nexusmods.com/newvegas/mods/35225/?)), so pulling it up is not excruciatingly slow.
-* I fixed the green tint problem with high resolution maps using [_Shiloh DS - Clean Pipboy Screen_](http://www.nexusmods.com/newvegas/mods/36255/?) mod. The "Clean Pipboy Screen" feature in [_Better High Detail Map and Icons_](http://www.nexusmods.com/fallout3/mods/16898/?) only removes "old electronics" artifacts from the Pip-Boy screen, but it doesn't remove the green tint. Besides, with this mod the map fits perfectly within the bounds of the usable area, without need to tinker with configuration files.
-* I relocated [_Improved Sound FX v1\_3_](http://www.nexusmods.com/fallout3/mods/627/?) after FWE, screwing up my functional approach to mod setup, but hey, you have to make sacrifices now and then.
+* I found a new mod to speed up the Pip-Boy animation (http://www.nexusmods.com/newvegas/mods/35225/[_Faster Pipboy Faster_]), so pulling it up is not excruciatingly slow.
+* I fixed the green tint problem with high resolution maps using http://www.nexusmods.com/newvegas/mods/36255/[_Shiloh DS - Clean Pipboy Screen_] mod. The "Clean Pipboy Screen" feature in http://www.nexusmods.com/fallout3/mods/16898/[_Better High Detail Map and Icons_] only removes "old electronics" artifacts from the Pip-Boy screen, but it doesn't remove the green tint. Besides, with this mod the map fits perfectly within the bounds of the usable area, without need to tinker with configuration files.
+* I relocated http://www.nexusmods.com/fallout3/mods/627/[_Improved Sound FX v1\_3_] after http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], screwing up my functional approach to mod setup, but hey, you have to make sacrifices now and then.
 
-Next stop: Mart Mutants Mod!
+Next stop: http://www.nexusmods.com/fallout3/mods/3211/[_Mart Mutants Mod_]!
 
 == (v0.24) [02/09/2016] Complete chapter 4.2 overhaul.
 
@@ -153,7 +153,7 @@ The chapter 4.1 (user interface) has been easier. Most of the pictures already h
 
 The biggest changes have been made in 4.1.5 (world map retexturing), because I finally managed to get rid of the green tint of the original map. The full-sized map of the mod is shown in all its colorful glory.
 
-I have not used [_Color Hi-Detailed map and icons_](http://www.nexusmods.com/fallout3/mods/1789/?) because I thought the maps in that mod were high-resolution, but nope!
+I have not used http://www.nexusmods.com/fallout3/mods/1789/[_Color Hi-Detailed map and icons_] because I thought the maps in that mod were high-resolution, but nope!
 
 == (v0.22) [29/08/2016] Chapter 3 rewritten and updated.
 
@@ -169,7 +169,7 @@ This is the final chapter in the first iteration (now it is, trust me). The next
 
 == (v0.20) [25/08/2016] Fixed load order lists.
 
-I have added a few missing load order lists in the initial chapters. I have also highlighted the installed files in the lists that didn't have them highlighted (all load order lists previous to _Project Reality_).
+I have added a few missing load order lists in the initial chapters. I have also highlighted the installed files in the lists that didn't have them highlighted (all load order lists previous to http://www.nexusmods.com/fallout3/mods/17418/[_Project Reality_]).
 
 == (v0.19) [24/08/2016] Section about people redesigned finished.
 
@@ -183,7 +183,7 @@ However, there are certain mods that I would like to include in the following re
 
 == (v0.18) [21/08/2016] Section about lighting finished.
 
-Added a new section about lighting, both in interiors and exteriors, setting a scarier mood in the nights. These mods fit perfectly with darker nights from _Project Reality_.
+Added a new section about lighting, both in interiors and exteriors, setting a scarier mood in the nights. These mods fit perfectly with darker nights from http://www.nexusmods.com/fallout3/mods/17418/[_Project Reality_].
 
 == (v0.17) [20/08/2016] Section about new visuals finished.
 
@@ -197,9 +197,9 @@ Added a new section about vision control (5.3), with four mods which allow to ch
 
 The final three chapters (5.4, 5.5 and 5.6) are on their way. I have planned the install order, so I have added the chapter stubs, writing down the remaining mods to install.
 
-== (v0.15) [07/08/2016] Section about Project Reality finished.
+== (v0.15) [07/08/2016] Section about _Project Reality_ finished.
 
-Added a new section about Project Reality, a mod that changes the way the Wasteland looks (much better, in my opinion), and adds dynamic weather and much darker (and terrifying) nights.
+Added a new section about http://www.nexusmods.com/fallout3/mods/17418/[_Project Reality_], a mod that changes the way the Wasteland looks (much better, in my opinion), and adds dynamic weather and much darker (and terrifying) nights.
 
 == (v0.14) [07/08/2016] Section about night sky enhancement finished.
 
@@ -213,13 +213,13 @@ The first chapter (5.1) changes the detail and brightness of the night sky with 
 
 I have added a small section about a mod that creates a list of all your fulfilled achievements in the game, with retroactive effect.
 
-There are no screenshots, though, because I am not getting the option in my PipBoy, neither in my regulator, nor in my vault dweller saved games.
+There are no screenshots, though, because I am not getting the option in my Pip-Boy, neither in my Regulator, nor in my Vault Dweller saved games.
 
 If I don't get this mod to work in a fresh playthrough, I will remove this chapter.
 
 == (v0.12) [07/08/2016] Section about Advanced Gear set finished.
 
-I have included a new section (4.4.2) about Gopher's Advanced Recon set, with new armor, trap detector, nightvision, thermal vision and range finder.
+I have included a new section (4.4.2) about Gopher's _Advanced Recon set_, with new armor, trap detector, nightvision, thermal vision and range finder.
 
 Besides, I have rearranged section 4, moving the expanded content to its own section (4.4.1), and planning a new section about a revamped achievement log (4.4.3).
 
@@ -235,36 +235,36 @@ On a side note, it's a bit difficult to write a guide like this with a cat cravi
 
 At last!
 
-I have finished the section about weapons system revamp (WMK, EVE and RH_IronSights). The game runs without crashes (apparently), but I have no installed the compatibility patch among FWE, EVE and MMM, because we are going to install Project Beauty, and there is a combo patch for all of them.
+I have finished the section about weapons system revamp (http://www.nexusmods.com/fallout3/mods/3388/[_WMK_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_]). The game runs without crashes (apparently), but I have no installed the compatibility patch among http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/3211/[_MMM_], because we are going to install http://www.nexusmods.com/fallout3/mods/6341/[_Project Beauty_], and there is a combo patch for all of them.
 
 The end is nigh!
 
-== (v0.9) [24/07/2016] Section about MMM reworked.
+== (v0.9) [24/07/2016] Section about _MMM_ reworked.
 
-I have rewritten the section about _Martigen's Mutant Mod_, using one of the merged patches from Paradox Ignition. I am going to use these patches for WMK, EVE and RH_IronSights also, applying a _Blackened_ compatibility patch when finished.
+I have rewritten the section about http://www.nexusmods.com/fallout3/mods/3211/[_Martigen's Mutant Mod_], using one of the merged patches from http://www.nexusmods.com/fallout3/mods/16787/[Paradox Ignition]. I am going to use these patches for http://www.nexusmods.com/fallout3/mods/3388/[_WMK_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/6938/[_RH\_IronSights_] also, applying a http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] compatibility patch when finished.
 
 == (v0.8) [24/07/2016] Section about audio overhaul finished.
 
-New section (4.2. Lend me your ears) about audio overhaul of the game. I have added a short chapter (4.1.7. Shed some light here, please) about Pip-Boy's lamplight revamp.
+New section ("4.2. Lend me your ears") about audio overhaul of the game. I have added a short chapter ("4.1.7. Shed some light here, please") about Pip-Boy's lamplight revamp.
 
-However, the big thing here is that I had to start modding the game from scratch, because I realized I had to use Paradox's The Mergers patches (along with Blackened compatibility patches) to the next main series of mods (FWE, MMM, EVE and WMK).
+However, the big thing here is that I had to start modding the game from scratch, because I realized I had to use http://www.nexusmods.com/fallout3/mods/16787/[Paradox's The Mergers] patches (along with http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] compatibility patches) to the next main series of mods (http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], http://www.nexusmods.com/fallout3/mods/3211/[_MMM_], http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] and http://www.nexusmods.com/fallout3/mods/3388/[_WMK_]).
 
 I didn't feel comfortable rolling back some mods, and my 7 GB backup copy didn't work because I didn't copy metadata from NMM describing the actual installed mods, so, I had no other choice.
 
 == (v0.7) [10/07/2016] Section about new content finished.
 
-New section (4.2.3. Expanding your world) about new content mods (_Alton, IL_, _Arefu Expanded_ and _Mothership Zeta Crew_).
+New section ("4.2.3. Expanding your world") about new content mods (http://www.nexusmods.com/fallout3/mods/16949/[_Alton, IL_], http://www.nexusmods.com/fallout3/mods/8976/[_Arefu Expanded_] and http://www.nexusmods.com/fallout3/mods/8747/[_Mothership Zeta Crew_]).
 
 == (v0.6) [10/07/2016] Section about _Martigen's Mutant Mod_ finished.
 
-New section (4.2.2. Fraternizing with the neighborhood) about _Martigen's Mutant Mod_, a mod that adds a lot of new creatures and encounter/fight mechanics to the game.
+New section ("4.2.2. Fraternizing with the neighborhood") about http://www.nexusmods.com/fallout3/mods/3211/[_Martigen's Mutant Mod_], a mod that adds a lot of new creatures and encounter/fight mechanics to the game.
 
 == (v0.5) [04/07/2016] Corrections and additions.
 
 Corrections and additions in sections 4.1.3 and 4.2.1.
 
 == (v0.4) [29/06/2016] Section about _Fallout 3 Wanderers Edition_ finished.
-The section 4.2.1 is finished, covering the installation of FWE, letting us play a completely different game, harsher and more challenging.
+The section 4.2.1 is finished, covering the installation of http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], letting us play a completely different game, harsher and more challenging.
 
 == (v0.3) [26/06/2016] Section about UI finished.
 
