@@ -99,7 +99,7 @@ This is a brand new chapter about http://www.nexusmods.com/fallout3/mods/712/[_R
 
 == (v0.30) [16/09/2016] Rewrite complete up to 4.4.3.
 
-The chapter about personal achievements log has been corrected. The log only appears in a fresh playthrough _using the main Vault 101 start_, not one of the FWE alternate starts.
+The chapter about personal achievements log has been corrected. The log only appears in a fresh playthrough _using the main Vault 101 start_, not one of the http://www.nexusmods.com/fallout3/mods/2761/[_FWE_] alternate starts.
 
 I have included a screenshot of the log in the ninth birthday of the Wanderer.
 
@@ -117,7 +117,7 @@ I have not tested the mods, so I hope the game won't crash when going on any of 
 
 The chapter about weapons (http://www.nexusmods.com/fallout3/mods/8340/[_EVE_], http://www.nexusmods.com/fallout3/mods/6938/[_RH_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_]) has changed dramatically. Using https://www.youtube.com/watch?v=TOSIL9k9dKk[Xuul's video] as a source of enlightenment, I have a less cluttered procedure, although a bit more complex. http://www.nexusmods.com/fallout3/mods/6938/[_RH_IronSights_] and http://www.nexusmods.com/fallout3/download/64569/[_WMK_] install procedures have been completely rewritten, and I have installed several bridges I left out the previous iteration.
 
-I also included the http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] patch between _FWE_, _MMM_ and _EVE_ permanently. I think it's safer to do so. I will include instructions for the http://www.nexusmods.com/fallout3/mods/6341/[_Project Beauty_] patch later.
+I also included the http://www.nexusmods.com/fallout3/mods/18173/[_Blackened_] patch between http://www.nexusmods.com/fallout3/mods/2761/[_FWE_], http://www.nexusmods.com/fallout3/mods/3211/[_MMM_] and http://www.nexusmods.com/fallout3/mods/8340/[_EVE_] permanently. I think it's safer to do so. I will include instructions for the http://www.nexusmods.com/fallout3/mods/6341/[_Project Beauty_] patch later.
 
 == (v0.26) [09/09/2016] Rewrite complete up to 4.3.3.
 
