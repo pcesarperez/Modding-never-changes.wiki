@@ -1,84 +1,23 @@
-These are the videos used to get inspiration throughout the writing of this guide. All the credit should go to their authors.
+These are the videos used to get inspiration throughout the writing of this guide. All videos have been created by https://www.youtube.com/channel/UC1CSCMwaDubQ4rcYCpX40Eg[Gopher], except https://www.youtube.com/watch?v=J4y4lui3l9U[Fallout 3 || Mod tutorial || Part 1: MMM, FWE & Blackened], which has been created by https://www.youtube.com/channel/UCKtIf0MLGt_E6PKYU-mYP_A[Xuul].
 
-.Fallout 3 : To ENB or not to ENB
-video::BP3timf65O4[youtube]
-
-
-.Fallout 3 Mod Clinic part 1 : Remastered, Blackened and Merged
-video::TeWV1wvg7cU[youtube]
-
-
-.Fallout 3 Mod Clinic part 2 : RH Ironsights
-video::fHbJjkBSD4g[youtube]
-
-
-.FALLOUT 3 Mod Clinic#3: UIO - User Interface Organizer
-video::bTlXOqV6pBA[youtube]
-
-
-.Fallout 3 Multicore Crash Fix
-video::gIY2J6W8FBU[youtube]
-
-
-.Fallout 3 Script Extender : FOSE (Installing and using)
-video::QK_f4vHiutA[youtube]
-
-
-.Fallout New Vegas Mod Clinic #24 : UIO - User Interface Organizer
-video::qSA2BFQ2zc4[youtube]
-
-
-.Load Order # 1 - What is it?
-video::YzsBKYUrcbE[youtube]
-
-
-.Load Order # 2 - LOOT
-video::SzoyWugzZAw[youtube]
-
-
-.Modding Fallout 3 - Part 1 : Getting Started with FWE and Marts Mutant Mod
-video::-SAeXsA6Nt8[youtube]
-
-
-.Modding Fallout 3 - Part 2 : User Interface mods
-video::aqCzCXEydwU[youtube]
-
-
-.Modding Fallout 3 - Part 3 : Weather and Lighting mods
-video::oHariRMIryI[youtube]
-
-
-.Modding Fallout 3 - Part 4 : Performance & Stability (BASIC)
-video::tONiXNbwSt0[youtube]
-
-
-.Modding Fallout 3 - Part 5 : Visual Enhancement mods
-video::ry-84eqDvr0[youtube]
-
-
-.Modding Fallout 3 - Part 6 : Weapon Mod Kits (WMK) and EVE mods
-video::Vli2y7ZDUbo[youtube]
-
-
-.Modding Fallout 3 - Part 7 : People Redesigned and Reanimated mods
-video::smLZNJIMCQA[youtube]
-
-
-.Modding Fallout 3 - Part 8 : Unified HUD Project
-video::oSaJVzGmQaI[youtube]
-
-
-.Modding Fallout 3 - Part 9 : FO3Edit
-video::uPK7R71zcwM[youtube]
-
-
-.Skyrim Mod Tool TES5EDIT : Cleaning your master files (REVISED)
-video::fw3g_N1jcZQ[youtube]
-
-
-.Fallout 3 mod : Advanced Recon Gear (Version 3.1)
-video::OsstmRso_Jw[youtube]
-
-
-.Fallout 3 || Mod tutorial || Part 1: MMM, FWE & Blackened
-video::J4y4lui3l9U[youtube]
+* https://www.youtube.com/watch?v=BP3timf65O4[Fallout 3 : To ENB or not to ENB] (21:36).
+* https://www.youtube.com/watch?v=TeWV1wvg7cU[Fallout 3 Mod Clinic part 1 : Remastered, Blackened and Merged] (24:12).
+* https://www.youtube.com/watch?v=fHbJjkBSD4g[Fallout 3 Mod Clinic part 2 : RH Ironsights] (16:33).
+* https://www.youtube.com/watch?v=bTlXOqV6pBA[FALLOUT 3 Mod Clinic#3: UIO - User Interface Organizer] (4:42).
+* https://www.youtube.com/watch?v=gIY2J6W8FBU[Fallout 3 Multicore Crash Fix] (03:17).
+* https://www.youtube.com/watch?v=QK_f4vHiutA[Fallout 3 Script Extender : FOSE (Installing and using)] (10:07).
+* https://www.youtube.com/watch?v=qSA2BFQ2zc4[Fallout New Vegas Mod Clinic #24 : UIO - User Interface Organizer] (11:23).
+* https://www.youtube.com/watch?v=YzsBKYUrcbE[Load Order # 1 - What is it?] (20:00).
+* https://www.youtube.com/watch?v=SzoyWugzZAw[Load Order # 2 - LOOT] (13:59).
+* https://www.youtube.com/watch?v=-SAeXsA6Nt8[Modding Fallout 3 - Part 1 : Getting Started with FWE and Marts Mutant Mod] (39:38).
+* https://www.youtube.com/watch?v=aqCzCXEydwU[Modding Fallout 3 - Part 2 : User Interface mods] (25:06).
+* https://www.youtube.com/watch?v=oHariRMIryI[Modding Fallout 3 - Part 3 : Weather and Lighting mods] (14:56).
+* https://www.youtube.com/watch?v=tONiXNbwSt0[Modding Fallout 3 - Part 4 : Performance & Stability (BASIC)] (26:38).
+* https://www.youtube.com/watch?v=ry-84eqDvr0[Modding Fallout 3 - Part 5 : Visual Enhancement mods] (30:00).
+* https://www.youtube.com/watch?v=Vli2y7ZDUbo[Modding Fallout 3 - Part 6 : Weapon Mod Kits (WMK) and EVE mods] (15:03).
+* https://www.youtube.com/watch?v=smLZNJIMCQA[Modding Fallout 3 - Part 7 : People Redesigned and Reanimated mods] (11:06).
+* https://www.youtube.com/watch?v=oSaJVzGmQaI[Modding Fallout 3 - Part 8 : Unified HUD Project] (11:00).
+* https://www.youtube.com/watch?v=uPK7R71zcwM[Modding Fallout 3 - Part 9 : FO3Edit] (39:13).
+* https://www.youtube.com/watch?v=fw3g_N1jcZQ[Skyrim Mod Tool TES5EDIT : Cleaning your master files (REVISED)] (13:24).
+* https://www.youtube.com/watch?v=OsstmRso_Jw[Fallout 3 mod : Advanced Recon Gear (Version 3.1)] (4:42).
+* https://www.youtube.com/watch?v=J4y4lui3l9U[Fallout 3 || Mod tutorial || Part 1: MMM, FWE & Blackened] (15:16).
