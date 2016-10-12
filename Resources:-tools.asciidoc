@@ -1,1 +1,10 @@
-*TODO*: fill in the blanks.
+We just need three tools to get the job done:
+
+http://www.nexusmods.com/games/mods/modmanager/[Nexus Mod Manager]::
+This is the tool of choice when it comes to keep all your mods organized and up-to-date.
+
+https://loot.github.io/[LOOT]::
+Installing mods on Bethesda games can be a pain in the ass, especially if you try to install a lot of possibly-colliding mods. This tool keeps the load order straight.
+
+http://www.nexusmods.com/fallout3/mods/637/[FO3Edit]::
+_Fallout 3_ itself comes out-of-the-box with certain errors in the main and DLC files, and this tool comes in handy to correct them. Besides, this is **THE** tool to create a merged patch to run the game with an absurd amount of mods.
