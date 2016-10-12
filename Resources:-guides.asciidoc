@@ -1,1 +1,9 @@
-**TODO**: fill in the blanks.
+These are the guides I have used to create the modding procedure.
+
+* http://www.tweakguides.com/Fallout3_1.html[_Fallout 3_ Tweaking Guide].
+* http://fallout.wikia.com/wiki/Gamebryo_console_commands[Gamebryo console commands].
+* http://steamcommunity.com/sharedfiles/filedetails/id=149946772[Guide to fix the game in order to run under modern versions of Windows].
+* http://www.ign.com/wikis/fallout-3/Item_Codes[Item Codes].
+* http://www.gamingboulevard.com/2015/01/lets-mod-fallout-3-100-mods/[Let's mod _Fallout 3_ with over 100 mods].
+* http://www.creationkit.com/index.php?title=TES5Edit_Cleaning_Guide_-_TES5Edit[TES5Edit cleaning guide].
+* http://www.sevenforums.com/gaming/20199-fallout-3-windows-7-w-quad-core.html[Why the game crashes if it runs in a box with multiple cores].
