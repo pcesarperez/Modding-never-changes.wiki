@@ -1,3 +1,12 @@
+== (v0.45) [15/10/2016] Organization of non-book contents.
+
+I have been doing a bit of spring-cleaning, creating support content that is not included in the book:
+
+* We have a https://github.com/pcesarperez/Modding-never-changes/wiki[wiki]!
+* The `README.md` file has a https://guides.github.com/features/wikis/[proper structure] now.
+* This changelog has been moved to https://github.com/pcesarperez/Modding-never-changes/wiki/Changelog[its own wiki page], as you can see.
+* I finally have a https://github.com/pcesarperez/Modding-never-changes/wiki/Roadmap[roadmap], although it has been created partially in hindsight.
+
 == (v0.44) [08/10/2016] Correction of chapter 6.9.
 
 The mod http://www.nexusmods.com/fallout3/mods/8260/[_Mothership Zeta DLC Retextured_] had a NMM non-compatible structure, so I have had to fix it and reinstall it.
