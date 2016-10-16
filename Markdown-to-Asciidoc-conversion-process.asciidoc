@@ -1,4 +1,8 @@
-= Markdown -> Asciidoc conversion process
+:icons: font
+
+This is the process followed to perform the conversion from the Markdown source to the new Asciidoc source.
+
+WARNING: Extensive use of regular expressions ahead. Keep on reading at your own risk.
 
 . Replacement of the main title with a proper header.
 . Replacement of the table of contents with a simple `:toc: left` attribute in the header. The TOC will be in its own column, to the left.
