@@ -1,5 +1,17 @@
 :icons: font
 
+////
+The following block ensures that GitHub shows proper icons in admonition blocks.
+@see http://blog.jdriven.com/2016/06/awesome-asciidoctor-using-admonition-icons-github/
+////
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
 This is the process followed to perform the conversion from the Markdown source to the new Asciidoc source.
 
 WARNING: Extensive use of regular expressions ahead. Keep on reading at your own risk.
