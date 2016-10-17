@@ -1,3 +1,13 @@
+== (v0.50) [17/10/2016] Conversion from Markdown to Asciidoc finished.
+
+This is a major milestone for the project `:)`
+
+Don't get me wrong... I do _love_ Markdown, but I have a serious crush with the possibilities of Asciidoc. I think it's more solid, more extensible and more formal. Besides, there are O'Reilly books out there created with Asciidoc. Oh, I know it's an https://en.wikipedia.org/wiki/Argument_from_authority[_argumentum ad verecundiam_] fallacy, but still...
+
+I would like to thank my friend https://github.com/emanchado[Esteban Manchado], for drawing my attention to Asciidoc, and, subsequently, to Asciidoctor.
+
+I have performed a raw conversion from Markdown to Asciidoc, with no further trifles. The next version will address some specific Asciidoc artifacts to improve the overall structure of the document.
+
 == (v0.45) [15/10/2016] Organization of non-book contents.
 
 I have been doing a bit of spring-cleaning, creating support content that is not included in the book:

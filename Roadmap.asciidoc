@@ -52,13 +52,13 @@ New chapters with mods difficult to fit in existing categories.
 Milestone 16 (done)::
 Rewriting of the chapter about changing the visual aspect of the game. This is the end of the second iteration. Bagged and tagged.
 
-Milestone 17 (in progress)::
+Milestone 17 (done)::
 Polish the GitHub infrastructure (Wiki pages, a proper `README.md`, etc.).
 
-Milestone 18::
-Convert the book from Markdown to Asciidoc format, parseable with https://asciidoctor.org[Asciidoctor]. Replace the `.md` file with an `.adoc` file. Generate a basic HTML guide with no custom visual theme.
+Milestone 18 (done)::
+Convert the book from Markdown to Asciidoc format, parseable with https://asciidoctor.org[Asciidoctor]. Replace the `.md` file with an `.asciidoc` file. Generate a basic HTML guide with no custom visual theme.
 
-Milestone 19::
+Milestone 19 (in progress)::
 Create a visual theme for the HTML version of the book.
 
 Milestone 20::
