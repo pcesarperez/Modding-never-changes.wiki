@@ -58,17 +58,20 @@ Polish the GitHub infrastructure (Wiki pages, a proper `README.md`, etc.).
 Milestone 18 (done)::
 Convert the book from Markdown to Asciidoc format, parseable with https://asciidoctor.org[Asciidoctor]. Replace the `.md` file with an `.asciidoc` file. Generate a basic HTML guide with no custom visual theme.
 
-Milestone 19 (in progress)::
+Milestone 19 (done)::
+Use Asciidoc specific syntax to improve the readability of the text (admonition blocks, for example).
+
+Milestone 20 (in progress)::
 Create a visual theme for the HTML version of the book.
 
-Milestone 20::
+Milestone 21::
 Install and document the toolchain to create a PDF file from the Asciidoc source.
 
-Milestone 21::
+Milestone 22::
 Publish the book. Where? I have not the slightest idea.
 
-Milestone 22::
+Milestone 23::
 ???
 
-Milestone 23::
+Milestone 24::
 Profit!

@@ -1,3 +1,9 @@
+== (v0.51) [29/10/2016] Added info blocks.
+
+I have added an info block in each chapter which uses mods. Each info block contains the list of the mods used in the chapter, thus giving a strong visual hint to find the mods at a glance.
+
+This is the last content-related version of the book, corrections aside (I hope so, at least). From now on, I am going to focus on layout and styles.
+
 == (v0.50) [17/10/2016] Conversion from Markdown to Asciidoc finished.
 
 This is a major milestone for the project `:)`
