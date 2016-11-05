@@ -1,3 +1,23 @@
+== (v0.7) [05/11/2016] Automation of the compilation process.
+
+I have automated the compilation process of the guide (sort of, at least).
+
+Using Maven and the Asciidoc maven plugin, I have created a POM file to create the final HTML5 product. There are a few quirks, anyway, because I am using BashOnWindows to install the toolchain, and there are thing a little bit underdeveloped right now.
+
+The structure of the project has changed dramatically, in order to give it a more software-like approach. All the contents are now under `[src/main]` folder, and the final product goes to the `[build]` folder.
+
+== (v0.61) [01/11/2016] Corrections to the stylesheet.
+
+Correction of links to the assets (fonts, images, etc.), which have been uncapitalized (does that word even exists?).
+
+The next step will be to automate the compilation process, including stylesheets.
+
+== (v0.6) [01/11/2016] First styled version of the guide.
+
+This is the first styled version of the guide, which will be subject to a "closed beta" revision (you know, my friends) to improve the overall aspect.
+
+I have used the https://github.com/asciidoctor/asciidoctor-stylesheet-factory[Asciidoctor Stylesheet Factory] to create the stylesheet for the guide. I will create a wiki page with the compilation process, anyway.
+
 == (v0.51) [29/10/2016] Added info blocks.
 
 I have added an info block in each chapter which uses mods. Each info block contains the list of the mods used in the chapter, thus giving a strong visual hint to find the mods at a glance.

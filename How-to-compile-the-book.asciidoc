@@ -1,0 +1,24 @@
+In order to compile the guide into HTML5 you will need the following tools (each version number, as of this writing; your mileage may vary):
+
+* https://rvm.io[Ruby Version Manager] (RVM), version 1.26.0.
+* https://www.ruby-lang.org[Ruby] 2.3.1, installed through RVM.
+* https://rubygems.org/gems/asciidoctor[Asciidoctor Ruby gem], version 1.5.5.
+* https://maven.apache.org[Apache Maven], version 3.0.5.
+* https://rubygems.org/gems/bundler[Bundler Ruby Gem], version 1.13.6.
+* https://github.com/asciidoctor/asciidoctor-stylesheet-factory[Asciidoctor Stylesheet Factory].
+
+Take into account that you will need a \*nix system to install this tools. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
+
+Let's say our guide repo is cloned in the folder `[$MODDING_NEVER_CHANGES]`, and the stylesheet factory repo is cloned in the folder `[$STYLESHEET_FACTORY]`. In order to compile the guide, you just need to navigate to `[$MODDING_NEVER_CHANGES]` and run the bash script `build-doc`. This script performs the following steps:
+
+. Copies the SASS files, used to generate the stylesheet, from `[$MODDING_NEVER_CHANGES/src/main/docs/sass]` into the corresponding folders in `[$STYLESHEET_FACTORY]`:
+* `Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass]`.
+* `\_Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass/settings]`.
+. Compiles the stylesheet invoking the command `compass compile` into the `[$STYLESHEET_FACTORY]` folder. This generates the CSS file with the styles.
+. Copies back the CSS file to the guide folder:
+* `Modding-never-changes.css` &rarr; `[$MODDING_NEVER_CHANGES/src/main/resources/styles]`.
+. Runs Maven using the command `mvn clean` to clean any previous compilation artifacts.
+. Runs Maven using the command `mvn` to compile the source Asciidoc files into the HTML5 product, which will be placed inside the folder `[$MODDING_NEVER_CHANGES/build]`.
+. Renames the generated file `Modding never changes.html` to `index.html`
+
+Ideally, each and every step could be performed by Maven, using the right plugins (take a look at the file `pom.xml` inside `[$MODDING_NEVER_CHANGES]`). However, the Windows Subsystem for Linux (WSL) is still in beta, lacking certain features, like process spawning, necessary to run the compilation process with Compass. Thus, the need for a bash script.
