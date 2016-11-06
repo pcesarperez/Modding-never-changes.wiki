@@ -1,3 +1,7 @@
+== (v0.81) [06/11/2016] Removed the watermark in the header image.
+
+I have removed the annoying watermark in the header image (why people put watermarks in pictures that don't belong to them, I wonder?). After a bit of searching, I found the original author (Daniel Kvasznicza) and the studio that created the image for Bethesda Softworks (Meduzarts). Give credit when credit is due.
+
 == (v0.8) [06/11/2016] Added a "meta" chapter.
 
 The chapter, named "Metacrap", contains information about the guide itself (version, author, etc.). It also points to the GitHub repo, closing the loop between the source and the published guide.
