@@ -1,3 +1,7 @@
+== (v0.8) [06/11/2016] Added a "meta" chapter.
+
+The chapter, named "Metacrap", contains information about the guide itself (version, author, etc.). It also points to the GitHub repo, closing the loop between the source and the published guide.
+
 == (v0.7) [05/11/2016] Automation of the compilation process.
 
 I have automated the compilation process of the guide (sort of, at least).
