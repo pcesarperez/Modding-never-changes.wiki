@@ -13,7 +13,7 @@ Let's say our guide repo is cloned in the folder `[$MODDING_NEVER_CHANGES]`, and
 
 . Copies the SASS files, used to generate the stylesheet, from `[$MODDING_NEVER_CHANGES/src/main/docs/sass]` into the corresponding folders in `[$STYLESHEET_FACTORY]`:
 * `Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass]`.
-* `\\_Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass/settings]`.
+* `_Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass/settings]`.
 . Compiles the stylesheet invoking the command `compass compile` into the `[$STYLESHEET_FACTORY]` folder. This generates the CSS file with the styles.
 . Copies back the CSS file to the guide folder:
 * `Modding-never-changes.css` &rarr; `[$MODDING_NEVER_CHANGES/src/main/resources/styles]`.
