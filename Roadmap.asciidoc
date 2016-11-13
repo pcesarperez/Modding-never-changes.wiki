@@ -67,14 +67,11 @@ Create a visual theme for the HTML version of the book.
 Milestone 21 (done)::
 Automate and document the compilation process for the guide.
 
-Milestone 22 (in progress)::
-Install and document the toolchain to create a PDF file from the Asciidoc source.
+Milestone 23 (done)::
+Publish the book.
 
-Milestone 23::
-Publish the book. Where? I have not the slightest idea.
-
-Milestone 24::
+Milestone 24 (done?)::
 ???
 
-Milestone 25::
+Milestone 25 (never)::
 Profit!
