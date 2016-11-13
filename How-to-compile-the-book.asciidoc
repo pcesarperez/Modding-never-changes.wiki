@@ -13,12 +13,10 @@ Let's say our guide repo is cloned in the folder `[$MODDING_NEVER_CHANGES]`, and
 
 . Copies the SASS files, used to generate the stylesheet, from `[$MODDING_NEVER_CHANGES/src/main/docs/sass]` into the corresponding folders in `[$STYLESHEET_FACTORY]`:
 * `Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass]`.
-* `_Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass/settings]`.
+* `\\_Modding-never-changes.scss` &rarr; `[$STYLESHEET_FACTORY/sass/settings]`.
 . Compiles the stylesheet invoking the command `compass compile` into the `[$STYLESHEET_FACTORY]` folder. This generates the CSS file with the styles.
 . Copies back the CSS file to the guide folder:
 * `Modding-never-changes.css` &rarr; `[$MODDING_NEVER_CHANGES/src/main/resources/styles]`.
-. Runs Maven using the command `mvn clean` to clean any previous compilation artifacts.
-. Runs Maven using the command `mvn` to compile the source Asciidoc files into the HTML5 product, which will be placed inside the folder `[$MODDING_NEVER_CHANGES/build]`.
-. Renames the generated file `Modding never changes.html` to `index.html`
+. Runs Maven using the command `mvn` to compile the source Asciidoc files into the HTML5 product, which will be placed in a ZIP file inside the folder `[$MODDING_NEVER_CHANGES/build]`.
 
 Ideally, each and every step could be performed by Maven, using the right plugins (take a look at the file `pom.xml` inside `[$MODDING_NEVER_CHANGES]`). However, the Windows Subsystem for Linux (WSL) is still in beta, lacking certain features, like process spawning, necessary to run the compilation process with Compass. Thus, the need for a bash script.
